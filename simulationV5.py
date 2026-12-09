@@ -270,7 +270,6 @@ plt.ylabel("s' (m/s)")
  
 # 4) Accélération
 plt.subplot(2, 2, 4)
-plt.plot(d_t, d_u_2, color = "orange")
 plt.plot(d_t, d_s_2, color = "blue")
 
 plt.title("Accélération")
